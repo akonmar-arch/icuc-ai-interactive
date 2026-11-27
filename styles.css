@@ -340,6 +340,8 @@
   .ink-art i { position: absolute; width: 255px; height: 255px; left: calc(50% - 127px); top: calc(50% - 127px); border: 1px solid rgba(81,36,122,.26); border-radius: 50%; }
   .ink-art b { color: rgba(81,36,122,.12); }
   .pathway-preview { height: 390px; overflow: hidden; background: #faf6f0; }
+  #case-6 { grid-column: 1 / -1; }
+  .creek-frame { display: block; align-self: center; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; background: #182c22; }
   .pathway-preview iframe { display: block; width: 100%; height: 100%; border: 0; }
   .meteor-cover, .featured-cover { display: block; width: 100%; height: auto; object-fit: cover; background: #000; }
   @media (min-width: 821px) {

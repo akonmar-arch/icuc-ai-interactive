@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溪涧花音 · 在本页试玩</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:#17281d}a{position:relative;display:grid;height:100%;place-items:center;color:#fff;font:600 clamp(13px,2.2vw,18px)/1.4 "Microsoft YaHei",sans-serif;text-decoration:none}img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}span{position:relative;display:flex;align-items:center;gap:.65em;padding:.72em 1.25em;border:1px solid #f1f4deaa;border-radius:2em;background:#14251eea;box-shadow:0 3px 18px #10241845}span::before{content:"";border-block:.4em solid transparent;border-left:.65em solid #e4edcd}a:hover span{background:#253f31}a:focus-visible{outline:0}a:focus-visible span{outline:3px solid #fff;outline-offset:4px}
+</style></head>
+<body><a id="enter" href="./index.html"><img src="cover.webp" width="960" height="540" alt="溪水穿过绿色山坡，粉色和紫色野花沿岸盛开"><span>在本页试玩</span></a>
+<script>
+const label=document.querySelector('#enter span');
+document.querySelector('#enter').addEventListener('click',e=>{
+  if(!e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey)label.textContent='正在载入花园…';
+});
+window.addEventListener('pageshow',()=>{label.textContent='在本页试玩'});
+</script></body></html>
